@@ -1,1 +1,1 @@
-# 1. [**Installation**](https://github.com/PyMxINI/ADLMARKETBOT/wiki/Installation)
+# 1. [**Installation**](https://github.com/PyMxINI/ADLMARKETBOTLITE/wiki/Welcome-to-the-ADLMARKETBOT-wiki!)
