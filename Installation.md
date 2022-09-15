@@ -1,4 +1,3 @@
-# Welcome to the ADLMARKETBOTLITE wiki!
 
 ## Загрузите и установите необходимые программы
 ### Python
