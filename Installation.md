@@ -18,3 +18,13 @@
 * Откройте папку где распаковали бота 
 * Откройте файл install 
 * После того как библиотеки установится вы можете просто открыть бота через файл start/так же через файл main.py /или через консоль см первый метод 
+
+# Настройка authdata.py + guard.json 
+Что бы изменить параметры authdata просто откройте файл через любой текстовый редактор 
+* login (Логин от аккаунта стим) > authdata
+* password (пароль от аккаунта стим) >authdata
+* api_key (стим апи ключ найти его можно [здесь](https://steamcommunity.com/dev/apikey)) > authdata
+* trader_api (steam-trader апи ключ найти его можно [здесь](http://api.steam-trader.com)) > authdata
+* steamid нужно указать цифры Steamid64 получить их можно здесь [Steamid64](https://steamrep.com/) > guard
+* shared_secret нужно скопировать из вашего sda файла > guard
+* identity_secret нужно скопировать из вашего sda файла  > guard
